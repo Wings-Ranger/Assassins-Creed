@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Layla Animus Interface (practice)</title>
+    <style>
+        body {
+            background-image: url('background.avif');
+            background-position: center bottom;
+            background-size: cover;
+            background-repeat: no-repeat;
+            height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #f0f0f0;
+        }
+    </style>
+    <link rel="stylesheet" href="flex1.css" />
+    <link rel="stylesheet" href="grid.css" />
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-item" id="files">
+                <img src="gridview_36_89e9f0.png" alt="Files" />
+                <p class="small_text">Files</p>
+            </div>
+
+            <div class="sidebar-item" id="media">
+                <img src="playcricle_36_89CFF0.png" alt="Media" />
+                <p class="small_text">Media</p>
+            </div>
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-item" id="logout">
+                <img src="power_icon_36_89CFF0.png" alt="Log Out" />
+                <p class="small_text">Log Out</p>
+            </div>
+        </div>
+    </aside>
+
+    <div class="screen-content">
+
+        <header class="top-bar">
+            <div class="weathersymbol">
+                <span class="weather-icon">⛅</span>
+                <span class="weather-condition"> Windy </span>
+                <span class="weather-temp">13°</span>
+            </div>
+            <p class="stan_text" id="welcome">Welcome <span class="highlight-name">Layla</span></p>
+        </header>
+        <main class="desktop-area">
+            <div class="folder-grid">
+                <div class="folder-group" id="Messenger">
+                    <img src="folder.png" class="Folder_Image" alt="Messengers" />
+                    <div class="folder-text">The Messengers</div>
+                </div>
+
+                <div class="folder-group" id="staff_eden">
+                    <img src="folder.png" class="Folder_Image" alt="Staff of Eden" />
+                    <span class="folder-text">Staff of Eden</span>
+                </div>
+
+                <div class="folder-group" id="SecureShare">
+                    <img src="folder.png" class="Folder_Image" alt="Secure Share" />
+                    <span class="folder-text">SecureShare</span>
+                </div>
+
+                <div class="folder-group" id="My_Stuff">
+                    <img src="folder.png" class="Folder_Image" alt="My Stuff" />
+                    <span class="folder-text">My Stuff</span>
+                </div>
+
+            </div>
+            <div>
+                <button>
+
+                </button>
+            </div>
+        </main>
+
+    </div>
+
+
+</body>
+</html>
